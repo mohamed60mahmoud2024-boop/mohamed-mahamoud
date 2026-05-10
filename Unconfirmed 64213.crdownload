@@ -1,0 +1,7 @@
+console.log("Website Loaded Successfully");
+const buttons = document.querySelectorAll("button");
+buttons.forEach(button => {
+    button.addEventListener("click", () => {
+        alert("Button Clicked Successfully!");
+    });
+})
